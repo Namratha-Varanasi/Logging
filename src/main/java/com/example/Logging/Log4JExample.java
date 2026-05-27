@@ -11,7 +11,7 @@ public class Log4JExample {
 
     public void process(){
 
-        System.out.println(logger.getClass().getName());
+        //System.out.println(logger.getClass().getName());
         logger.trace("Trace message");
         logger.debug("Debug message");
         logger.info("Info message");
