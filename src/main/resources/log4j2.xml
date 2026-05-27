@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status = "INFO">
+    <Appenders>
+        <Console name ="LogToConsole" target="SYSTEM_OUT">
+            <PatternLayout>
+                <Pattern>
+                    %d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %logger{36} - %msg%n
+                </Pattern>
+
+            </PatternLayout>
+
+        </Console>
+
+        <File name ="LogToFile" fileName="logs/myLogging.logs">
+            <PatternLayout>
+                <Pattern>
+                    %d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %logger{36} - %msg%n
+                </Pattern>
+            </PatternLayout>
+
+        </File>
+
+
+    </Appenders>
+
+    <Loggers>
+        <root level="WARN">
+            <AppenderRef ref="LogToConsole"/>
+            <AppenderRef ref="LogToFile"/>
+        </root>
+        <Logger name="com.example" level="TRACE" additivity="false">
+            <AppenderRef ref="LogToConsole"/>
+            <AppenderRef ref="LogToFile"/>
+        </Logger>
+    </Loggers>
+</Configuration>

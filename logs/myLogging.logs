@@ -1,0 +1,10 @@
+2026-05-27 16:39:50 [main] INFO  com.example.Logging.LoggingApplication - Starting LoggingApplication using Java 21.0.2 with PID 16156 (F:\LEARNING\IntelliJ-Workspace\Logging\target\classes started by ssvna in F:\LEARNING\IntelliJ-Workspace\Logging)
+2026-05-27 16:39:50 [main] DEBUG com.example.Logging.LoggingApplication - Running with Spring Boot v4.0.6, Spring v7.0.7
+2026-05-27 16:39:50 [main] INFO  com.example.Logging.LoggingApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-27 16:39:50 [main] INFO  com.example.Logging.LoggingApplication - Started LoggingApplication in 0.717 seconds (process running for 1.712)
+2026-05-27 16:39:50 [main] TRACE com.example.Logging.Log4JExample - Trace message
+2026-05-27 16:39:50 [main] DEBUG com.example.Logging.Log4JExample - Debug message
+2026-05-27 16:39:50 [main] INFO  com.example.Logging.Log4JExample - Info message
+2026-05-27 16:39:50 [main] WARN  com.example.Logging.Log4JExample - Warning message
+2026-05-27 16:39:50 [main] ERROR com.example.Logging.Log4JExample - Error message
+2026-05-27 16:39:50 [main] FATAL com.example.Logging.Log4JExample - Fatal message
